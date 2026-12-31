@@ -1,0 +1,17 @@
+{
+  "name": "flight-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "机票价格监控平台（基础框架）：监控任务、定时抓取、价格历史与低价提醒",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
